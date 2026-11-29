@@ -3,9 +3,6 @@ set -euo pipefail
 
 echo "Validating Techcake application..."
 
-# TEMPORARY: Deliberately fail to test CodeDeploy automatic rollback.
-exit 1
-
 HEALTH_FILE="/tmp/techcake-health.json"
 rm -f "$HEALTH_FILE"
 
