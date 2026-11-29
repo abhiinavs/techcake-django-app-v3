@@ -45,3 +45,4 @@ Refer to your Track 3 task sheet for the requirements and definition of done.
 Blue/green deployment verification.
 Verification run for Task 6.
 Task 6 continuous health-check verification.
+Task 6 launch template version 11 verification.
