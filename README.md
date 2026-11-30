@@ -46,3 +46,4 @@ Blue/green deployment verification.
 Verification run for Task 6.
 Task 6 continuous health-check verification.
 Task 6 launch template version 11 verification.
+Task 6: Fresh deployment after Auto Scaling capacity cleanup.
